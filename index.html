@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terminología Contable - Proyecto Académico</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.7;
+overflow-x:hidden;
+}
+
+header{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+background:linear-gradient(135deg,#0f172a,#1e293b,#0f172a);
+}
+
+header h1{
+font-size:3.5rem;
+font-weight:800;
+background:linear-gradient(90deg,#38bdf8,#a78bfa);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+header p{
+margin-top:20px;
+font-size:1.2rem;
+opacity:0.8;
+}
+
+section{
+padding:100px 12%;
+}
+
+h2{
+font-size:2rem;
+margin-bottom:40px;
+color:#38bdf8;
+border-left:5px solid #38bdf8;
+padding-left:15px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+padding:40px;
+border-radius:20px;
+margin-bottom:60px;
+box-shadow:0 20px 60px rgba(0,0,0,0.4);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.box{
+background:rgba(255,255,255,0.07);
+padding:25px;
+border-radius:15px;
+transition:0.4s;
+}
+
+.box:hover{
+transform:translateY(-8px);
+background:#38bdf8;
+color:black;
+}
+
+canvas{
+margin-top:30px;
+}
+
+footer{
+background:#0f172a;
+text-align:center;
+padding:40px;
+opacity:0.6;
+}
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.fade.visible{
+opacity:1;
+transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Terminología Contable</h1>
+<p>Infografía Académica Digital – Contabilidad y Costos</p>
+<p>Said Antonio Valencia Castrillo</p>
+</header>
+
+<section class="fade">
+<h2>1. Fundamentos de la Contabilidad</h2>
+
+<div class="card">
+<p>
+La contabilidad es un sistema de información que permite registrar, clasificar y analizar las operaciones económicas realizadas por una empresa.
+Su propósito es suministrar información financiera confiable para la toma de decisiones administrativas, legales y financieras.
+</p>
+
+<br>
+
+<p>
+La ecuación contable básica establece que:
+<strong>Activo = Pasivo + Patrimonio</strong>.
+Esta igualdad representa el equilibrio financiero de la empresa y demuestra que todos los recursos provienen de aportes propios o de terceros.
+</p>
+
+<br>
+
+<p>
+La partida doble indica que cada transacción afecta mínimo dos cuentas: una se debita y otra se acredita, manteniendo el equilibrio contable.
+</p>
+</div>
+</section>
+
+<section class="fade">
+<h2>2. Clasificación y Naturaleza de las Cuentas</h2>
+
+<div class="card">
+<div class="grid">
+<div class="box">
+<h3>Activos</h3>
+<p>Bienes y derechos que posee la empresa. Naturaleza deudora.</p>
+</div>
+
+<div class="box">
+<h3>Pasivos</h3>
+<p>Obligaciones con terceros. Naturaleza acreedora.</p>
+</div>
+
+<div class="box">
+<h3>Patrimonio</h3>
+<p>Aportes de los socios y utilidades acumuladas. Naturaleza acreedora.</p>
+</div>
+
+<div class="box">
+<h3>Ingresos</h3>
+<p>Incrementos económicos obtenidos por la actividad empresarial.</p>
+</div>
+
+<div class="box">
+<h3>Gastos</h3>
+<p>Disminuciones económicas necesarias para operar.</p>
+</div>
+</div>
+
+<canvas id="graficoCuentas"></canvas>
+
+</div>
+</section>
+
+<section class="fade">
+<h2>3. Plan Único de Cuentas (PUC)</h2>
+
+<div class="card">
+<p>
+El Plan Único de Cuentas organiza la información contable en códigos numéricos estructurados jerárquicamente:
+</p>
+
+<br>
+
+<ul>
+<li><strong>1:</strong> Activos</li>
+<li><strong>2:</strong> Pasivos</li>
+<li><strong>3:</strong> Patrimonio</li>
+<li><strong>4:</strong> Ingresos</li>
+<li><strong>5:</strong> Gastos</li>
+<li><strong>6:</strong> Costos</li>
+</ul>
+
+<br>
+
+<p>
+Esta estructura facilita la uniformidad en el registro contable y permite elaborar estados financieros estandarizados.
+</p>
+</div>
+</section>
+
+<section class="fade">
+<h2>4. Transacciones y Cierre Contable</h2>
+
+<div class="card">
+<p>
+Las transacciones contables son hechos económicos que modifican la estructura financiera de la empresa.
+Ejemplos: compra de mercancía, pago de nómina, venta de productos o adquisición de activos.
+</p>
+
+<br>
+
+<p>
+El cierre contable es el proceso mediante el cual se cancelan las cuentas nominales (ingresos y gastos) al finalizar el período contable,
+determinando la utilidad o pérdida del ejercicio.
+</p>
+</div>
+</section>
+
+<section class="fade">
+<h2>5. Pagos Laborales y Nómina</h2>
+
+<div class="card">
+<p>
+La nómina es el documento donde se registran los pagos efectuados a los trabajadores.
+Incluye los valores devengados como salario básico, horas extras y comisiones,
+así como las deducciones correspondientes a salud, pensión y retenciones.
+</p>
+
+<br>
+
+<p>
+Los pagos laborales constituyen una obligación legal y deben registrarse adecuadamente
+según las normas contables y laborales vigentes.
+</p>
+</div>
+</section>
+
+<section class="fade">
+<h2>6. Bibliografía</h2>
+
+<div class="card">
+<p>
+Alcarria Jaime, J. (2016). <em>Contabilidad financiera I</em>. Universitat Jaume I.
+</p>
+
+<p>
+Fierro Martínez, Á. M. (2016). <em>Clasificación y naturaleza de las cuentas</em>. Ecoe Ediciones.
+</p>
+
+<p>
+Fernández Álvarez, C. A., & Miñambres Puig, P. (2015). <em>Contabilidad de costes</em>. Dykinson.
+</p>
+</div>
+</section>
+
+<footer>
+Proyecto Académico 2026 – Universidad Nacional Abierta y a Distancia
+</footer>
+
+<script>
+// Animación Scroll
+const faders = document.querySelectorAll('.fade');
+const appear = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('visible');
+}
+});
+},{threshold:0.2});
+faders.forEach(fader=>appear.observe(fader));
+
+// Gráfico
+const ctx = document.getElementById('graficoCuentas');
+new Chart(ctx, {
+type: 'bar',
+data: {
+labels: ['Activos','Pasivos','Patrimonio','Ingresos','Gastos'],
+datasets: [{
+label: 'Naturaleza Contable',
+data: [5,4,4,4,5],
+backgroundColor:'#38bdf8'
+}]
+},
+options: {
+responsive:true,
+plugins:{legend:{display:false}},
+scales:{y:{beginAtZero:true}}
+}
+});
+</script>
+
+</body>
+</html>
